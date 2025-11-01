@@ -1,0 +1,18 @@
+
+paths:
+  raw_csv: data/raw/synth_data.csv
+  processed_parquet: data/processed/features.parquet
+  model_dir: models
+  model_path: models/baseline.joblib
+
+training:
+  target: y
+  test_size: 0.2
+  random_state: 42
+  model: "RandomForest"   # options: RandomForest, LogisticRegression
+  rf:
+    n_estimators: 100
+    max_depth: 8
+  logreg:
+    C: 1.0
+    max_iter: 200
